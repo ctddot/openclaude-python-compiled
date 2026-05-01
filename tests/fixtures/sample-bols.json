@@ -1,0 +1,156 @@
+[
+  {
+    "id": "abc123def456",
+    "bolNumber": "MAEU-2024-001",
+    "date": "2024-03-15",
+    "shipper": {
+      "name": "Shenzhen Electronics Manufacturing Co Ltd",
+      "address": "No. 88 Longhua Street, Shenzhen",
+      "country": "China"
+    },
+    "consignee": {
+      "name": "Pacific Import Group LLC",
+      "address": "1234 Harbor Blvd, Los Angeles, CA 90001",
+      "country": "United States"
+    },
+    "origin": {
+      "name": "Yantian",
+      "country": "China",
+      "unloc": "CNYTN"
+    },
+    "destination": {
+      "name": "Los Angeles",
+      "country": "United States",
+      "unloc": "USLAX"
+    },
+    "vessel": {
+      "name": "MSC DIANA",
+      "carrier": "MSC",
+      "flag": "Panama",
+      "voyage": "VA402R",
+      "imo": "9839430"
+    },
+    "cargo": [
+      {
+        "description": "Consumer Electronics - Smartphone Components",
+        "hsCode": "8517.62",
+        "weight": 18500,
+        "weightUnit": "KG",
+        "quantity": 850,
+        "quantityUnit": "CARTONS"
+      }
+    ],
+    "totalWeight": 18500,
+    "weightUnit": "KG",
+    "containerCount": 2,
+    "containerType": "40HC",
+    "freightTerms": "PREPAID",
+    "source": "test-fixture"
+  },
+  {
+    "id": "xyz789ghi012",
+    "bolNumber": "EVER-2024-002",
+    "date": "2024-03-18",
+    "shipper": {
+      "name": "Hanoi Textile & Apparel JSC",
+      "address": "456 Industrial Zone, Hanoi",
+      "country": "Vietnam"
+    },
+    "consignee": {
+      "name": "Fashion Retail Group Inc",
+      "address": "500 Fifth Ave, New York, NY 10036",
+      "country": "United States"
+    },
+    "notifyParty": {
+      "name": "Global Freight Forwarders LLC",
+      "country": "United States"
+    },
+    "origin": {
+      "name": "Hai Phong",
+      "country": "Vietnam",
+      "unloc": "VNHPH"
+    },
+    "destination": {
+      "name": "New York",
+      "country": "United States",
+      "unloc": "USNYC"
+    },
+    "vessel": {
+      "name": "EVER GIVEN",
+      "carrier": "Evergreen",
+      "flag": "Panama",
+      "voyage": "0EV4NE1MA"
+    },
+    "cargo": [
+      {
+        "description": "Apparel - Women's Clothing",
+        "hsCode": "6204",
+        "weight": 12300,
+        "weightUnit": "KG",
+        "quantity": 1200,
+        "quantityUnit": "CARTONS"
+      },
+      {
+        "description": "Apparel - Men's Clothing",
+        "hsCode": "6203",
+        "weight": 8700,
+        "weightUnit": "KG",
+        "quantity": 900,
+        "quantityUnit": "CARTONS"
+      }
+    ],
+    "totalWeight": 21000,
+    "weightUnit": "KG",
+    "containerCount": 3,
+    "containerType": "40HC",
+    "freightTerms": "PREPAID",
+    "source": "test-fixture"
+  },
+  {
+    "id": "lmn345opq678",
+    "bolNumber": "COSCO-2024-003",
+    "date": "2024-03-20",
+    "shipper": {
+      "name": "Shenzhen Electronics Manufacturing Co Ltd",
+      "address": "No. 88 Longhua Street, Shenzhen",
+      "country": "China"
+    },
+    "consignee": {
+      "name": "TechDistrib GmbH",
+      "address": "Industriestraße 44, Hamburg",
+      "country": "Germany"
+    },
+    "origin": {
+      "name": "Nansha",
+      "country": "China",
+      "unloc": "CNNSN"
+    },
+    "destination": {
+      "name": "Hamburg",
+      "country": "Germany",
+      "unloc": "DEHAM"
+    },
+    "vessel": {
+      "name": "COSCO SHIPPING UNIVERSE",
+      "carrier": "COSCO",
+      "flag": "Hong Kong",
+      "voyage": "030W"
+    },
+    "cargo": [
+      {
+        "description": "Laptop Computers and Accessories",
+        "hsCode": "8471.30",
+        "weight": 24000,
+        "weightUnit": "KG",
+        "quantity": 2000,
+        "quantityUnit": "UNITS"
+      }
+    ],
+    "totalWeight": 24000,
+    "weightUnit": "KG",
+    "containerCount": 3,
+    "containerType": "40HC",
+    "freightTerms": "COLLECT",
+    "source": "test-fixture"
+  }
+]

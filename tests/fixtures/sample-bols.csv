@@ -1,0 +1,4 @@
+date,bol_number,shipper_name,shipper_country,consignee_name,consignee_country,port_of_loading,origin_country,port_of_discharge,destination_country,vessel_name,carrier,description,hs_code,weight_kg,containers
+2024-03-15,MAEU-CSV-001,Alpha Exports Ltd,India,Beta Imports Corp,United States,Nhava Sheva,India,Los Angeles,United States,MAERSK EINDHOVEN,Maersk,"Cotton Textiles, Fabric",5209,15000,2
+2024-03-16,HAPAG-CSV-002,Seoul Steel Corp,South Korea,Euro Steel GmbH,Germany,Busan,South Korea,Hamburg,Germany,HAMBURG SÜDL,Hapag-Lloyd,Steel Coils,7209,85000,5
+2024-03-17,CMA-CSV-003,Jakarta Furniture Works,Indonesia,IKEA Distribution,Netherlands,Tanjung Priok,Indonesia,Rotterdam,Netherlands,CMA CGM MARCO POLO,CMA CGM,"Wooden Furniture, Flat Pack",9403,32000,4

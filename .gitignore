@@ -1,0 +1,10 @@
+node_modules/
+dist/
+coverage/
+.env
+.pipeline-state.json
+vault/BOLs/*.md
+vault/Companies/*.md
+vault/Routes/*.md
+vault/Cargo/*.md
+*.log
